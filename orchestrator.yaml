@@ -1,0 +1,12 @@
+version: "1"
+name: test-app
+services:
+  - name: web
+    image: nginx:alpine
+    port: 80
+    healthPath: /
+    env:
+      NGINX_HOST: localhost
+settings:
+  isolation: namespace
+  ttl: 1h
